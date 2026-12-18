@@ -1,0 +1,4 @@
+2026-12-10 09:01:15 | INFO | User zahid logged in successfully
+2026-12-10 09:07:30 | WARNING | Multiple failed login attempts for user admin
+2026-12-10 09:08:00 | ERROR | Account locked for user admin (too many attempts)
+2026-12-10 09:15:22 | INFO | User priya logged in successfully

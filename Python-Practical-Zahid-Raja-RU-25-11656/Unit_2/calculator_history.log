@@ -1,0 +1,8 @@
+2026-12-18 08:46:52,904 | INFO | OP=add | a=15 | b=25 | RESULT=40.0000
+2026-12-18 08:46:52,904 | ERROR | OP=div | a=10 | b=0 | ERROR=Cannot divide by zero.
+2026-12-18 08:46:52,904 | INFO | OP=sqrt | a=144 | b=None | RESULT=12.0000
+2026-12-18 08:46:52,904 | ERROR | OP=sqrt | a=-9 | b=None | ERROR=Cannot compute square root of a negative number.
+2026-12-18 08:46:52,905 | INFO | OP=log10 | a=1000 | b=None | RESULT=3.0000
+2026-12-18 08:46:52,905 | INFO | OP=sin | a=30 | b=None | RESULT=0.5000
+2026-12-18 08:46:52,905 | INFO | OP=pow | a=2 | b=8 | RESULT=256.0000
+2026-12-18 08:46:52,905 | ERROR | OP=invalid_op | a=5 | b=5 | ERROR=Unsupported operation: invalid_op

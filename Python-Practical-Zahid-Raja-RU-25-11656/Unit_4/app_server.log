@@ -1,0 +1,6 @@
+2026-12-10 09:00:01 | INFO | Server started on port 8080
+2026-12-10 09:05:12 | WARNING | High memory usage detected (78%)
+2026-12-10 09:10:44 | ERROR | Database connection timeout
+2026-12-10 09:12:00 | INFO | Retrying database connection...
+2026-12-10 09:12:03 | INFO | Database connection restored
+2026-12-10 09:20:19 | ERROR | Failed to fetch user profile for id=42

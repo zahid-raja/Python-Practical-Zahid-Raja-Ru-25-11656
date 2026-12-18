@@ -1,0 +1,17 @@
+=== MULTI-FILE LOG ANALYSIS REPORT ===
+Files Analyzed : 2
+Total Entries  : 10
+
+--- Severity Breakdown ---
+INFO     : 5
+WARNING  : 2
+ERROR    : 3
+
+--- Warnings ---
+[app_server.log] 2026-12-10 09:05:12 - High memory usage detected (78%)
+[auth_server.log] 2026-12-10 09:07:30 - Multiple failed login attempts for user admin
+
+--- Errors ---
+[app_server.log] 2026-12-10 09:10:44 - Database connection timeout
+[app_server.log] 2026-12-10 09:20:19 - Failed to fetch user profile for id=42
+[auth_server.log] 2026-12-10 09:08:00 - Account locked for user admin (too many attempts)
